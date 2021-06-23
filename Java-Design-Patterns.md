@@ -1,7 +1,7 @@
 #  What are Design Patterns?
 Design patterns are like **software templates** that occurs in multiple instances while designing Software Application or Framework
 
-We have to give kudos to Gang Of Four:** Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides** were the authors of the book on the Java Design Patterns.
+We have to give kudos to Gang Of Four:Erich Gamma, Richard Helm, Ralph Johnson and John Vlissides were the authors of the book on the Java Design Patterns.
 
 # Types of Design Patterns
 * Creational Design Patterns are concerned with the method of creating Objects.
